@@ -8,6 +8,10 @@ Production deployment is static:
 - CI compares the public page with the built HTML before reporting success
 - the target web server serves the site directly from that directory
 
+The volume name follows the repository name, and so do the CI secrets. After a
+rename, create the volume and copy the secrets under the new name before the
+first push.
+
 Environment-specific server names, SSH targets, and web-root paths are kept out
 of this public repository.
 
