@@ -1,5 +1,6 @@
 when:
   - event: [push, manual]
+    branch: main
 
 labels:
   static-site-host: "true"
