@@ -25,6 +25,10 @@ export const links: LinkItem[] = [
     title: "Donate"
   },
   {
+    href: "https://shop.catarchy.org",
+    title: "Shop"
+  },
+  {
     href: "https://slot4.me/booking/catarchy",
     title: "Book a visit"
   },
