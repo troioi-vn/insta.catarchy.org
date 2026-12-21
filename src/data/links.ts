@@ -13,6 +13,10 @@ export const links: LinkItem[] = [
     featured: true
   },
   {
+    href: "https://catarchy.org/",
+    title: "Catarchy.org"
+  },
+  {
     href: "https://patreon.com/catarchy",
     title: "Become a Patron"
   },
